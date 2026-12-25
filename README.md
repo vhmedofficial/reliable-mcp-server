@@ -1,5 +1,6 @@
 # TechShop Reliable Read-Only MCP Server
 ![Reliability Checks](https://github.com/vhmedofficial/reliable-mcp-server/actions/workflows/test.yml/badge.svg)
+
 A hardened, read-only **Model Context Protocol (MCP)** server wrapping a business product catalog in **SQLite**, built with the official **MCP Python SDK v2** (`MCPServer`). Designed with production reliability guardrails: strict **Pydantic input validation**, **sliding-window rate limiting**, **driver-level read-only database enforcement**, and **structured JSON logging**.
 
 ## Features & Reliability Controls
